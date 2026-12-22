@@ -1,5 +1,8 @@
 # Welcome to your Lovable project
 
+> [!NOTE]
+> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+
 ## Project info
 
 **URL**: https://lovable.dev/projects/5c045bf2-18c0-41c4-a3d5-6df3e9ea6909
